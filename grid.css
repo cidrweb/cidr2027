@@ -39,6 +39,7 @@
         display: grid;
         grid-gap: 1em;
         grid-template-rows:
+            [time-0845] auto
             [time-0850] auto
             [time-0855] auto
             [time-0900] auto
@@ -194,6 +195,7 @@
             [time-1010] auto
             [time-1015] auto
             [time-1020] auto
+            [time-1030] auto
             [time-1045] auto
             [time-1050] auto
             [time-1055] auto
@@ -427,7 +429,7 @@
     display: block;
     font-style: italic;
     font-weight: bold;
-    color: #FFD000;
+    color: #F3E5C0;
 }
 
 .session-location {
