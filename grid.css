@@ -420,6 +420,17 @@
     font-size: 1em;
 
 }
+.session .keynote-link {
+    color: inherit;
+    font-style: normal;
+    text-decoration: none;
+}
+
+.session .keynote-link:hover,
+.session .keynote-link:focus-visible {
+    text-decoration: underline;
+}
+
 .session-talk {
     display: block;
     font-style: italic;
